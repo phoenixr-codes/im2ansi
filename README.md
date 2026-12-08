@@ -5,6 +5,9 @@
     <img align="center" src="./logo.svg" />
 </p>
 
+> [!CAUTION]
+> This project has been [migrated to Codeberg](https://codeberg.org/jonasds/ansify).
+
 `im2ansi` is a tool for turning images into ANSI art as seen above. It supports
 ANSI (terminal), HTML and SVG output.
 
